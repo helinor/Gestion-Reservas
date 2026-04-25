@@ -1,0 +1,7 @@
+# Backend
+reservacion-backend/target/
+
+# Frontend
+reservacion-frontend/node_modules/
+reservacion-frontend/.angular/
+reservacion-frontend/dist/
